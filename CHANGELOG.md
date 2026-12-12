@@ -1,5 +1,9 @@
 # Changelog
 
+## v12 - 2026-12-12
+
+- Upgrade the base image to: <https://hub.docker.com/layers/library/clojure/temurin-21-tools-deps-alpine/images/sha256-286167db68665fcec137c590b2fe8f8fad34e8bb7efd009054e683a683e556d2>
+
 ## v11 - 2026-06-09
 
 - Upgrades the base image to: <https://hub.docker.com/layers/library/clojure/temurin-21-tools-deps-alpine/images/sha256-e7534968e364dd5457785a57d8e8e4b6e0f581110b4c4a40194ad6c115633e43>
