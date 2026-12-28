@@ -1,5 +1,5 @@
 # https://hub.docker.com/layers/library/clojure/temurin-21-tools-deps-alpine/images/sha256-286167db68665fcec137c590b2fe8f8fad34e8bb7efd009054e683a683e556d2
-FROM clojure:temurin-21-tools-deps-alpine@sha256:286167db68665fcec137c590b2fe8f8fad34e8bb7efd009054e683a683e556d2
+FROM clojure:temurin-21-tools-deps-alpine@sha256:9162d815b74e2dde626949add04e73a573ad562851978488bd0fd94b1e3ff301
 
 # https://github.com/reviewdog/reviewdog/blob/master/CHANGELOG.md#v0210---2025-09-03
 ENV REVIEWDOG_VERSION=v0.21.0
